@@ -1,0 +1,420 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+    font-family: MagnetLight;
+    src: url(/MagnetTrial-ExtraLight-BF65f3b2c458ace.otf);
+}
+@font-face {
+    font-family: MagnetRegular;
+    src: url(/MagnetTrial-Light-BF65f3b2c535033.otf);
+}
+@font-face {
+    font-family: MagnetBold;
+    src: url(/MagnetTrial-Regular-BF65f3b2c4d8cea.otf);
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #D3CBC0;
+  font-family: MagnetRegular;
+}
+
+.wrapper{
+    width: 100%;
+    position: relative;
+}
+
+.page{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+
+}
+.page img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+main{
+    position: absolute;
+    top: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    margin: 0px 150px;
+}
+.shop{
+height: 100%;
+display: flex;
+justify-content: start;
+align-items: center;
+gap: 30px;
+
+}
+
+.shop p{
+    font-size: 11px;
+    font-family: MagnetLight;
+}
+
+.button-container{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: end;
+    margin-right: 150px;
+
+}
+.credit-text{
+    display: flex;
+    gap: 5px;
+    margin-right: 15px;
+}
+.credit-text h4{
+    font-family: magnetlight;
+    font-size: 12px;
+    color: #717767;
+}
+.credit-svg{
+    border: 1px solid transparent;
+}
+.cart-svg,.profile-svg{
+    border: 1px solid #403F3D;
+    border-radius: 4px;
+    padding: 2px;
+    font-size: 28px;
+}
+.overlay{
+    height: 100%;
+    width: 100%;
+    background-color: #00000000;
+    position: absolute;
+    top: 0;
+    padding-top: 110px;
+    padding-left: 150px;
+}
+.overlay h1{
+    width: 50%;
+    font-size: 61px;
+    font-weight: 600;
+    font-family: MagnetLight;
+}
+.card-container{
+   display: flex;
+   gap: 20px;
+   width: 100%;
+   margin: 400px 150px;
+}
+.card{
+    height: 280px;
+    width: 280px;
+    background-color: rgba(255, 255, 255, 0.389);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    transition: all ease 0.3s;
+    position: relative;
+
+}
+.text-container p{
+    font-size: 26px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+
+}
+.text-container{
+    height: 4vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.card:hover{
+    background-color: #FFFDF5;
+}
+.card:hover p{
+    margin-top: -20%;
+}
+.pragaraph-container{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 2px;
+    bottom: 40%;
+    z-index: 9999;
+}
+.pragaraph-container .para {
+    width: 100%;
+    height: 2vh;
+    position: relative;
+
+}
+.pragaraph-container .para h4{
+    font-size: 12px;
+    position: absolute;
+    width: 100%;
+    height: 2vh;
+    left: 0;
+    top: 100;
+    width: 100%;
+    padding-left: 10px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+    opacity: 0;
+}
+.card:hover .pragaraph-container .para h4{
+    top: 0;
+}
+.card:hover .pragaraph-container .para h4{
+    opacity: 1;
+}
+
+.text-style p{
+    font-size: 26px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+
+}
+.text-style{
+    height: 4vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.card:hover{
+    background-color: #FFFDF5;
+}
+.card:hover p{
+    margin-top: -20%;
+}
+.pragaraph-style{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 2px;
+    bottom: 50%;
+    z-index: 9999;
+}
+.pragaraph-style .para {
+    width: 100%;
+    height: 2vh;
+    position: relative;
+
+}
+.pragaraph-style .para h4{
+    font-size: 12px;
+    position: absolute;
+    width: 100%;
+    height: 2vh;
+    left: 0;
+    top: 100;
+    width: 100%;
+    padding-left: 10px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+    opacity: 0;
+}
+.card:hover .pragaraph-style .para h4{
+    top: 0;
+}
+.card:hover .pragaraph-style .para h4{
+    opacity: 1;
+}
+
+.text-style2 p{
+    font-size: 26px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+
+}
+.text-style2{
+    height: 4vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.card:hover{
+    background-color: #FFFDF5;
+}
+.card:hover p{
+    margin-top: -20%;
+}
+.pragaraph-style2{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 2px;
+    bottom: 50%;
+    z-index: 9999;
+}
+.pragaraph-style2 .para {
+    width: 100%;
+    height: 2vh;
+    position: relative;
+
+}
+.pragaraph-style2 .para h4{
+    font-size: 12px;
+    position: absolute;
+    width: 100%;
+    height: 2vh;
+    left: 0;
+    top: 100;
+    width: 100%;
+    padding-left: 10px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+    opacity: 0;
+}
+.card:hover .pragaraph-style2 .para h4{
+    top: 0;
+}
+.card:hover .pragaraph-style2 .para h4{
+    opacity: 1;
+}
+
+@media (max-width:1000px) {
+    .shop p{
+    font-size: 5px;
+    font-family: MagnetLight;
+    color: blue;
+}
+
+}
+.marquee{
+    height: 100vh;
+    width: 100%;
+    background-color: #D3CBC0;
+    position: relative;
+
+}
+
+.marquee img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    scale: 0.5;
+}
+
+.marquee-overlay{
+    height: 100%;
+    width: 100%;
+    background-color: #00000000;
+    position: absolute;
+    top: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.marquee-divs{
+    height: 10vh;
+    width: 100%;
+    
+    display: flex;
+    gap: 20px;
+
+}
+
+.marquee-track-top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: max-content;
+    animation: marquee 12s linear infinite;
+}
+
+.marquee-container{
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: fit-content;
+     
+    flex-shrink: 0;
+    gap: 50px;
+    
+}
+
+.marquee-container h1{
+    font-family: magnetlight;
+    font-size: 40px;
+}
+
+@keyframes marquee {
+    0%{
+        transform: translateX(0%);
+    }
+
+    100%{
+        transform: translateX(-50%);
+    }
+    
+}
+
+.marquee-track-bottom {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: max-content;
+    animation: marquee-bottom 12s linear infinite;
+}
+
+
+@keyframes marquee-bottom {
+    0%{
+        transform: translate(-50%);
+    }
+    100%{
+        transform: translate(0%);
+    }
+    
+}
+
+.three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+}
